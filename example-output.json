@@ -1,0 +1,170 @@
+[
+  {
+    "url": "https://stripe.com/privacy",
+    "current_checked_at": "2026-11-26T15:17:45.617Z",
+    "requested_date": "2025-11-26",
+    "earlier_version_date": "2025-11-26",
+    "earlier_version_url": "https://web.archive.org/web/20251126133312/https://stripe.com/privacy",
+    "paragraphs_removed": 85,
+    "paragraphs_added": 134,
+    "paragraphs_current": 283,
+    "materiality": "material",
+    "changes": [
+      {
+        "topic": "data collection",
+        "what_changed": "The definition and scope of Financial Partners and Service Providers were expanded to include more types of payment-related entities and services.",
+        "before": "\"Financial Partners\" are financial institutions, banks, and other partners such as payment method acquirers, payout providers, and card networks that we partner with to provide the Services.",
+        "after": "\"Financial Partners\" are financial institutions, banks, and other partners such as payment method acquirers, payment intermediaries, payment aggregators, payout providers, payment method providers, payment processors, and card networks that we partner with, directly or indirectly, to provide the Services. \"Service Provider\" means any third party who processes Personal Data on behalf of Stripe...",
+        "impact": "Users may have their data shared with a broader range of payment intermediaries and third parties assisting Stripe service provision.",
+        "direction": "worse for users"
+      },
+      {
+        "topic": "data collection",
+        "what_changed": "Added explanation of 'Service Provider' role as third parties processing personal data on behalf of Stripe for services like cloud infrastructure and fraud screening.",
+        "before": null,
+        "after": "\"Service Provider\" means any third party who processes Personal Data on behalf of Stripe to assist us in providing the Services...",
+        "impact": "Stripe now explicitly acknowledges more third parties processing user data, possibly increasing data sharing breadth.",
+        "direction": "worse for users"
+      },
+      {
+        "topic": "AI and model training",
+        "what_changed": "Introduced Agentic Payments service allowing AI agents or automated software to make purchases on user's behalf, involving sharing payment credentials and transaction data with these agents.",
+        "before": null,
+        "after": "Stripe offers services that allow you to authorize an AI agent, AI platform, or other automated software program (“agent operator”) to initiate purchases and payments on your behalf... Stripe may share your payment credential and/or the associated token, and relevant transaction data, with the agent operator, merchant, payment networks, financial institutions, their service providers, and other partners involved...",
+        "impact": "Users can authorize AI agents for payments, but their personal and transaction data is shared with multiple parties including AI operators.",
+        "direction": "worse for users"
+      },
+      {
+        "topic": "data collection",
+        "what_changed": "Financial Connections service updated to clarify data accessed with user consent, usage solely to fulfill requested service, and explicit statement that bank data is not used for marketing without separate consent.",
+        "before": "You can also share and save bank account details to your Link account using Stripe’s Financial Connections product... You can ask us to cease the collection of such data at any time.",
+        "after": "With your consent, Stripe's Financial Connections service allows you to link your bank account... Stripe uses this data solely to fulfill the service you requested... Bank account data is not used for Stripe's own marketing without your separate consent. You may revoke your bank connection at any time...",
+        "impact": "Users get clearer assurances about the purpose and consent for bank data use and easier options to revoke consent.",
+        "direction": "better for users"
+      },
+      {
+        "topic": "data collection",
+        "what_changed": "Added Stablecoin and Blockchain Payments section explaining transactions recorded on public blockchains and their permanence.",
+        "before": null,
+        "after": "Where Stripe supports payment or payout in stablecoins or other digital assets, your transaction will be recorded on a public blockchain. Blockchain records are permanent and cannot be altered or deleted by Stripe or by you...",
+        "impact": "Users engaging with stablecoin/blockchain payments have notice that their transaction data is publicly recorded and permanent, increasing transparency.",
+        "direction": "neutral"
+      },
+      {
+        "topic": "data collection",
+        "what_changed": "New BNPL Pre-qualification section describing data sharing with BNPL providers for pre-qualified offers and clarifying BNPL providers are independent data controllers.",
+        "before": null,
+        "after": "When BNPL options are displayed... Stripe may share limited Personal Data... with BNPL providers to enable those providers to assess pre-qualified offers. BNPL providers are independent data controllers...",
+        "impact": "Users understand better how their data is shared with BNPL providers and that those providers are responsible for data handling.",
+        "direction": "neutral"
+      },
+      {
+        "topic": "data collection",
+        "what_changed": "Added End Customer Credit and Debit Card Services section explaining data collection and credit bureaus reports for eligibility when applying for cards via Stripe Issuing service.",
+        "before": null,
+        "after": "Stripe offers services to enable our Business Users, on behalf of an Issuing Bank, to provide credit or debit cards to consumers. If you apply... Stripe will collect your Personal Data... We may also obtain credit reports about you from credit bureaus...",
+        "impact": "Users applying for credit/debit cards through Stripe issuing are informed about data collection and credit checks.",
+        "direction": "neutral"
+      },
+      {
+        "topic": "data sharing and sale",
+        "what_changed": "Clarified that Stripe may share Transaction Data with multiple parties including agent operators, merchants, payment networks, financial institutions, their service providers, and other partners for agentic payments.",
+        "before": null,
+        "after": "Stripe may share your payment credential and/or the associated token, and relevant transaction data, with the agent operator, merchant, payment networks, financial institutions, their service providers, and other partners involved...",
+        "impact": "Users' data shared more widely in relation to authorized AI-agent payments, which increases data sharing.",
+        "direction": "worse for users"
+      },
+      {
+        "topic": "user rights",
+        "what_changed": "Introduced ability for users to view, modify, and revoke AI agent authorizations for Link connected agents via account settings.",
+        "before": null,
+        "after": "For Link connected agents, you can view, modify, and revoke the scope of agent authorizations at any time through your Link account settings.",
+        "impact": "Users gain explicit controls over AI agent permissions, improving data control.",
+        "direction": "better for users"
+      }
+    ],
+    "summary": "Stripe expanded the range of third parties involved in processing your data, including AI agents for payments, increasing data sharing breadth; however, you now have clearer control to revoke AI agent authorizations and bank account connections. The policy adds new services like blockchain payments, BNPL offers, and credit card issuance with appropriate data disclosures. Users should review these changes carefully and exercise their control options if desired.",
+    "ai_model": "openai/gpt-4.1-mini",
+    "ai_tokens": 6997
+  },
+  {
+    "url": "https://zoom.us/privacy",
+    "current_checked_at": "2026-11-26T15:17:58.798Z",
+    "requested_date": "2025-11-26",
+    "earlier_version_date": "2021-08-24",
+    "earlier_version_url": "https://web.archive.org/web/20210824160555/https://zoom.us/privacy",
+    "paragraphs_removed": 234,
+    "paragraphs_added": 112,
+    "paragraphs_current": 128,
+    "materiality": "major",
+    "changes": [
+      {
+        "topic": "data collection",
+        "what_changed": "Introduced new categories of personal data collected such as 'Limited Information from Zoom Email and Calendar Services' and 'Content from Third-Party Integrations'.",
+        "before": null,
+        "after": "\"Limited Information from Zoom Email and Calendar Services: \\\"Zoom Email\\\" refers to Zoom’s native email service ... Zoom does have access to email metadata ...\" and \"Content from Third-Party Integrations: Account owners and/or their licensed end users can access emails, calendars, files and other information from third-party services through their Zoom client ...\"",
+        "impact": "Users now have their email metadata and third-party integrated content potentially collected and processed by Zoom, expanding the scope of data collection.",
+        "direction": "worse for users"
+      },
+      {
+        "topic": "content licence",
+        "what_changed": "Explicitly stated that Zoom employees do not access or use Customer Content without authorization and that Customer Content is not used to train Zoom's or third-party AI models.",
+        "before": "\"Zoom employees do not access meeting, webinar, or messaging content (specifically, audio, video, files, and ... unless directed by an account owner, or as required for legal, safety, or security reasons ...\"",
+        "after": "\"Zoom employees do not access or use Customer Content including meeting, webinar, messaging, or email content ... unless authorized ... We also use personal data for customer support ... Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content ... to train Zoom’s or its third-party artificial intelligence models.\"",
+        "impact": "Provides greater clarity and reassurance to users about privacy of their content and non-use for AI training.",
+        "direction": "better for users"
+      },
+      {
+        "topic": "AI and model training",
+        "what_changed": "Zoom clarified that it does not use communications-like Customer Content to train AI models and introduced use of intelligent features that may use AI to process Customer Content solely to provide those features.",
+        "before": null,
+        "after": "\"Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content ... to train Zoom’s or its third-party artificial intelligence models.\" and \"Zoom provides intelligent features ... These tools may use artificial intelligence ... to process Customer Content and context solely to provide the intelligent features.\"",
+        "impact": "Users' content will not be used for AI training but may be processed by AI to provide intelligent features, balancing privacy and functionality.",
+        "direction": "better for users"
+      },
+      {
+        "topic": "retention",
+        "what_changed": "New data retention rule for enhanced features: data about facial geometry and/or voiceprint will be deleted when no longer necessary or after two years since last interaction.",
+        "before": null,
+        "after": "\"This data will be deleted when no longer necessary, adequate, or relevant to offering the features or when two years have passed since your last interaction with Zoom, whichever occurs first.\"",
+        "impact": "Users' biometric data related to enhanced features is explicitly subject to time-limited retention, increasing user control over sensitive data.",
+        "direction": "better for users"
+      },
+      {
+        "topic": "data sharing and sale",
+        "what_changed": "Introduced sharing of information with third-party advertising partners and acquisition-related sharing.",
+        "before": null,
+        "after": "\"Zoom may also obtain information from third-party advertising partners that deliver ads displayed on Zoom products and services ...\" and \"We may share personal data with actual or prospective acquirers ... in any sale, merger, restructuring, or change in control ...\"",
+        "impact": "User data may now be shared with advertising partners and in business transactions, potentially increasing exposure of personal data.",
+        "direction": "worse for users"
+      },
+      {
+        "topic": "user rights",
+        "what_changed": "Added references to California & Other U.S. State Privacy Rights and a specific California Privacy Notice.",
+        "before": null,
+        "after": "\"California residents, please see our California Privacy Notice at Collection , and California & Other U.S. State Privacy Rights sections.\" and sections with these titles.",
+        "impact": "Users in California and some U.S. states gain clarity and additional privacy rights in compliance with regional laws.",
+        "direction": "better for users"
+      },
+      {
+        "topic": "cookies and ads",
+        "what_changed": "Zoom clarified use of marketing and third party partners for advertising and analytics with possible user consent requirements.",
+        "before": "\"Marketing and Analytics Partners: Zoom uses third-party marketing and advertising partners to provide statistics and analysis ... To opt out of third-party cookies ...\"",
+        "after": "\"Marketing and Promotions: If authorized by any applicable settings, to permit Zoom and/or its third party marketing partners to market, advertise, and promote Zoom products and services ... We may also use this information to provide advertisements to you ...\"",
+        "impact": "Users have potentially more controlled marketing and promotion exposure, with settings to authorize marketing activities.",
+        "direction": "better for users"
+      },
+      {
+        "topic": "other",
+        "what_changed": "Added details on Local Device Video Features processing data locally without retention or identification and introduced intelligent features processing using AI for providing functionalities.",
+        "before": null,
+        "after": "\"Local Device Video Features: ... processed on your device to apply the selected features. Such data does not leave your device, is not retained ...\" and \"Intelligent Features: ... may use artificial intelligence ... to process Customer Content and context solely to provide the intelligent features.\"",
+        "impact": "Users benefit from enhanced privacy for certain video features processed locally and from AI-powered intelligent features that improve user experience.",
+        "direction": "better for users"
+      }
+    ],
+    "summary": "Zoom’s updated privacy statement introduces collection of email metadata and third-party integrated content, expanding data collection scope. It clarifies that user content is not accessed without authorization nor used for AI training, enhancing privacy assurances. New intelligent AI features may process user content to provide functionalities. Users' biometric data used for enhanced features is now retained no longer than necessary or two years. California residents have new explicit privacy rights references. Marketing practices now require user authorization. Additionally, some video features process data locally without retention. Users should review these changes and adjust their settings or consent preferences accordingly.",
+    "ai_model": "openai/gpt-4.1-mini",
+    "ai_tokens": 6960
+  }
+]
